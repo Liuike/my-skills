@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "tri-model-orchestrator-mcp": {
+      "command": "__PYTHON_EXECUTABLE__",
+      "args": [
+        "__SERVER_SCRIPT__"
+      ],
+      "env": {
+        "LUNA_MODEL": "gpt-6-luna",
+        "SOL_MODEL": "gpt-6.2-sol"
+      }
+    }
+  }
+}

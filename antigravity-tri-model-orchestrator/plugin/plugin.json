@@ -1,0 +1,11 @@
+{
+  "name": "tri-model-orchestrator",
+  "displayName": "Tri-Model Orchestrator",
+  "description": "Orchestrate Gemini as main orchestrator with gpt-6-luna as main worker and gpt-6.2-sol as reviewer and complex worker, including a structured Gemini <-> gpt-6.2-sol consensus loop.",
+  "version": "1.0.0",
+  "suggestedPrompts": [
+    "Check Tri-Model Orchestrator status and verify API connectivity to gpt-6-luna and gpt-6.2-sol",
+    "Use the tri-model workflow to design and implement a new feature with a Gemini <-> gpt-6.2-sol plan consensus",
+    "Run a Tier 2 multi-file refactor delegating implementation to gpt-6-luna and diff review to gpt-6.2-sol"
+  ]
+}

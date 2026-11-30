@@ -1,0 +1,12 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+
+# Python virtual environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Machine-local generated MCP config
+antigravity-tri-model-orchestrator/plugin/mcp_config.json
