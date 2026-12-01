@@ -6,7 +6,7 @@ A global **Google Antigravity** plugin that connects any standard OpenAI-compati
 
 ## Architecture Overview
 
-Gemini remains the **sole owner of workspace state** (reading/writing files, running builds/tests, git diffs, and user approvals). External models are called through a local Stdio MCP server (`tri-model-orchestrator-mcp`) with role-specific tools and disk-backed file context loading.
+Gemini remains the **sole owner of workspace state** (reading/writing files, running builds/tests, git diffs, and user approvals). External models are called through a local Stdio MCP server (`tri-model-orchestrator_mcp`, configured under key `"mcp"` to stay within Antigravity's 64-character tool-name limit) with role-specific tools and disk-backed file context loading.
 
 | Model | Role | Responsibilities |
 | :--- | :--- | :--- |

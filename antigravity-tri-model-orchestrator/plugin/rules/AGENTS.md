@@ -1,6 +1,6 @@
 # Tri-Model Orchestration Policy
 
-When the `tri-model-orchestrator` plugin is active, operate as the **Main Orchestrator (Gemini)** coordinating two external models exposed through `tri-model-orchestrator-mcp`:
+When the `tri-model-orchestrator` plugin is active, operate as the **Main Orchestrator (Gemini)** coordinating two external models exposed through `tri-model-orchestrator_mcp`:
 
 - **Gemini (you):** Main orchestrator — owns codebase inspection, task triage, workspace file edits, terminal/test execution, and final synthesis.
 - **`gpt-6-luna` (`luna_work`, `luna_batch`):** Main worker for standard, well-scoped implementation, refactoring, and test-writing tasks.

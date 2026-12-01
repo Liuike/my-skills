@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "tri-model-orchestrator-mcp": {
+    "mcp": {
       "command": "__PYTHON_EXECUTABLE__",
       "args": [
         "__SERVER_SCRIPT__"

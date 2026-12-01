@@ -101,9 +101,11 @@ def _write_mcp_config(
     dry_run: bool,
 ) -> Path:
     server_script = dst_plugin / "server" / "orchestrator_mcp.py"
+    # Keep the server key short: Antigravity prefixes plugin MCP tools as
+    # `mcp_<pluginName>_<serverKey>_<toolName>` with a 64-character max.
     cfg = {
         "mcpServers": {
-            "tri-model-orchestrator-mcp": {
+            "mcp": {
                 "command": venv_py.as_posix(),
                 "args": [server_script.as_posix()],
                 "env": {

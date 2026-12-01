@@ -10,7 +10,7 @@ description: >-
 
 # Tri-Model Orchestration Runbook
 
-You (Gemini) are the **Main Orchestrator**. You own all workspace state: reading/writing files, running builds/tests, git diffs, and user communication. External models (`gpt-6-luna` and `gpt-6.2-sol`) are invoked through the `tri-model-orchestrator-mcp` tools.
+You (Gemini) are the **Main Orchestrator**. You own all workspace state: reading/writing files, running builds/tests, git diffs, and user communication. External models (`gpt-6-luna` and `gpt-6.2-sol`) are invoked through the `tri-model-orchestrator_mcp` tools.
 
 Pass `workspace_root` and `context_files` (file paths) to MCP tools whenever possible so the MCP server loads file contents directly from disk rather than burning tokens pasting whole files into tool arguments.
 

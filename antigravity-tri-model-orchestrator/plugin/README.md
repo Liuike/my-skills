@@ -15,6 +15,6 @@ Global Antigravity plugin that connects your OpenAI-compatible external API endp
 
 ## Included Components
 
-- **MCP Server (`tri-model-orchestrator-mcp`):** `orchestrator_status`, `luna_work`, `luna_batch`, `sol_independent_plan`, `sol_work`, `sol_review`, `close_session`.
+- **MCP Server (`tri-model-orchestrator_mcp`):** `orchestrator_status`, `luna_work`, `luna_batch`, `sol_independent_plan`, `sol_work`, `sol_review`, `close_session`.
 - **Rule (`rules/AGENTS.md`):** Always-on triage policy for Tier 1/2/3 routing.
 - **Skill (`skills/tri-model-orchestrate/SKILL.md`):** Complete execution & Gemini ↔ `gpt-6.2-sol` consensus runbook.
